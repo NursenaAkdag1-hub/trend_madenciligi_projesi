@@ -1,0 +1,11 @@
+{
+  "toplam_urun": 320969,
+  "hedef_tanimi": "Öne Çıkan Ürün (Featured)",
+  "pozitif_oran": 16.9,
+  "en_guclu_kural": "open-source -> github (Lift: 8.41)",
+  "en_etkili_shap_oznitelik": "Aciklama_Kelime_Sayisi",
+  "lgbm_auc": 0.7609,
+  "bert_auc": 0.7407,
+  "lgbm_f1": 0.0988,
+  "bert_f1": 0.0
+}
